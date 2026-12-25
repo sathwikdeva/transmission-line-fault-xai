@@ -22,4 +22,4 @@ A six-class transmission line fault classifier (**No Fault, LG, LL, LLG, LLL, LL
 **Key Finding:** Most of the accuracy jump comes from separating balanced three-phase faults (**LLL vs. LLLG**) using a sub-ampere simulator offset (~0.7 A vs. 0.001 A). Under noise below 40 dB or a 1 A dead-band, that separation collapses—merging LLL and LLLG keeps accuracy at **≥99.6%**.
 
 ## Files
-- `fault_classification_xai.ipynb` – Full training, evaluation, noise sweep, and SHAP notebook.
+- `powersystems(2).ipynb` – Full training, evaluation, noise sweep, and SHAP notebook.
